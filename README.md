@@ -1,16 +1,90 @@
-# React + Vite
+# Career Blaze
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a job portal that I made while learning and practicing Frontend Development.  
+This project is still a work in progress.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# 🚀 Project Setup Guide
 
-## React Compiler
+This guide explains how to clone, install, and run this React project on your system.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📦 1. Clone the Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/TheAjayKumarr/Job-Portal.git
+```
+
+After cloning, navigate to the project folder:
+```bash
+cd Job-Portal
+```
+## 📁 2. Install Dependencies
+
+Make sure you have Node.js and npm installed.
+
+Install all project dependencies by running:
+```bash
+npm install
+```
+
+This command will automatically install all packages listed in package.json, including:
+
+React, React DOM
+
+React Router / React Router DOM
+
+@reduxjs/toolkit
+
+react-redux
+
+Tailwind CSS + @tailwindcss/vite
+
+and more…
+
+No need to install anything manually.
+
+## ▶️ 3. Run the Development Server
+
+Start the project using:
+```bash
+npm run dev
+```
+
+You will see a local development URL in the terminal, usually:
+```text
+http://localhost:5173
+```
+
+Open this link in your browser to view the project.
+
+## 🛠 4. Build for Production (Optional)
+
+To create an optimized production build:
+```bash
+npm run build
+```
+
+The output will be created in the dist/ folder.
+
+## 📄 5. Important Notes
+
+Do not download or commit node_modules/.
+It gets auto-installed via npm install.
+
+Make sure you have:
+
+Node.js 18+
+
+npm 9+ (recommended)
+
+If you face any issues, try clearing dependencies:
+```bash
+rm -rf node_modules
+npm install
+```
+## 🤝 Contributing
+
+Feel free to modify the code, create new components, or improve the UI/UX.
