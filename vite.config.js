@@ -8,5 +8,5 @@ export default defineConfig({
   server: {
     historyApiFallback: true, // 👈 ensures React Router paths work on reload
   },
-  base: "/Job-Portal"
+  base: "/Job-Portal/"
 })
